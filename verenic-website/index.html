@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08090b">
+  <meta name="description" content="Verenic Studio — engineering ideas, creating experiences, building intelligence. Technology, AI research and creative digital solutions.">
+  <meta property="og:title" content="Verenic Studio — Technology with Purpose">
+  <meta property="og:description" content="Verified Engineering & Research for Evolving Next-gen Intelligent Creations. Software engineering, AI research, and creative digital solutions.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo/logo.png">
+  <title>Verenic Studio — Technology with Purpose</title>
+  <link rel="icon" type="image/png" href="assets/logo/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="intro-screen" id="intro" aria-hidden="true">
+    <div class="intro-logo">
+      <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/></svg>
+      <img src="assets/logo/logo-v.png" alt="">
+    </div>
+    <div class="intro-word">VERENIC STUDIO</div>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Verenic Studio home">
+      <img class="brand-mark" src="assets/logo/logo.png" alt="Verenic Studio logo">
+      <span class="brand-name">VERENIC<span>STUDIO</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a>
+      <a href="#services">Expertise</a>
+      <a href="#innovation">Innovation Lab</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#work">Projects</a>
+      <a href="#process">Our Process</a>
+      <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="assets/videos/verenic-showreel.mp4" type="video/mp4">
+        </video>
+      </div>
+      <canvas class="fx" aria-hidden="true"></canvas>
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> TECHNOLOGY · RESEARCH · CREATIVE</p>
+        <h1>Ideas engineered.<br><em>Experiences</em> created.</h1>
+        <p class="hero-sub">We bring technology and creativity together to build meaningful digital experiences and intelligent solutions for what comes next.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#services">Explore our expertise <span>↗</span></a>
+          <a class="text-link" href="#work">Discover our work <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="status-dot"></span> Independent thinking. Purposeful execution.</div>
+      </div>
+      <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE</span><span class="hero-bottom-line"></span><span>TECHNOLOGY WITH PURPOSE</span>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div>
+        <span>Web Development ✦ AI &amp; Machine Learning ✦ Cybersecurity ✦ Agentic AI ✦ Brand Identity ✦ Video Production ✦ </span>
+        <span>Web Development ✦ AI &amp; Machine Learning ✦ Cybersecurity ✦ Agentic AI ✦ Brand Identity ✦ Video Production ✦ </span>
+      </div>
+    </div>
+
+    <section class="intro section-pad" id="about">
+      <div class="section-kicker reveal">01 / ABOUT VERENIC</div>
+      <div class="intro-layout">
+        <h2 class="section-heading reveal">A studio built at<br>the intersection of<br><em>logic and imagination.</em></h2>
+        <div class="intro-copy reveal">
+          <p class="lead">Verenic Studio is an emerging technology and creative solutions company focused on transforming ideas into meaningful digital experiences.</p>
+          <p class="acronym-line"><strong>VERENIC</strong> — Verified Engineering &amp; Research for Evolving Next-gen Intelligent Creations.</p>
+          <p>We bring together software development, artificial intelligence, machine learning, cybersecurity, digital media, graphic design and content creation under one integrated vision.</p>
+          <p>Our approach combines technical thinking with creative execution — from developing websites and applications to exploring LLMs, Agentic AI and intelligent automation.</p>
+          <div class="personality-tags" aria-label="Brand personality">
+            <span>Professional</span><span>Innovative</span><span>Trustworthy</span><span>Transparent</span><span>Technology-driven</span><span>Creative</span><span>Research-focused</span><span>Client-oriented</span>
+          </div>
+          <a class="arrow-link" href="#contact">Start a conversation <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="pillars">
+        <article class="pillar-card reveal"><span class="pillar-number">01</span><div class="line-icon">⌘</div><h3>Technology &amp;<br>Engineering</h3><p>Software, applications and technical solutions.</p></article>
+        <article class="pillar-card reveal"><span class="pillar-number">02</span><div class="line-icon">⌬</div><h3>AI Research &amp;<br>Innovation</h3><p>Exploring emerging technologies and intelligent systems.</p></article>
+        <article class="pillar-card reveal"><span class="pillar-number">03</span><div class="line-icon">◇</div><h3>Creative &amp; Digital<br>Solutions</h3><p>Branding, media, content and online presence.</p></article>
+      </div>
+
+      <div class="mission-vision reveal">
+        <article class="mv-card mv-mission">
+          <span class="eyebrow">OUR MISSION</span>
+          <p>To deliver accessible, reliable and innovative technology and creative solutions that help individuals and organizations achieve their goals.</p>
+        </article>
+        <article class="mv-card mv-vision">
+          <span class="eyebrow">OUR VISION</span>
+          <p>To build a technology-driven organization recognized for software engineering, AI research, digital innovation and creative excellence.</p>
+        </article>
+      </div>
+
+      <div class="values-block">
+        <div class="sub-header reveal">
+          <span class="eyebrow">CORE VALUES</span>
+          <h3>Principles that guide every engagement.</h3>
+        </div>
+        <div class="values-grid">
+          <div class="value-item reveal"><b>01</b><span>Innovation and continuous learning</span></div>
+          <div class="value-item reveal"><b>02</b><span>Quality and accountability</span></div>
+          <div class="value-item reveal"><b>03</b><span>Transparency and integrity</span></div>
+          <div class="value-item reveal"><b>04</b><span>Creativity and problem-solving</span></div>
+          <div class="value-item reveal"><b>05</b><span>Client-focused execution</span></div>
+          <div class="value-item reveal"><b>06</b><span>Responsible technology development</span></div>
+          <div class="value-item reveal"><b>07</b><span>Continuous improvement</span></div>
+        </div>
+        <p class="fine-print reveal">Values are practised, not just printed: we scope work honestly, communicate clearly and describe our capabilities only as far as we can deliver them.</p>
+      </div>
+
+      <div class="leadership-block reveal">
+        <div class="leadership-card">
+          <div class="leadership-id">
+            <span class="eyebrow">FOUNDER &amp; LEADERSHIP</span>
+            <h3>Vaibhav Kumar Verma</h3>
+            <p class="leadership-role">Founder &amp; CEO · Verenic Studio</p>
+            <p class="leadership-bio">With a focus on software engineering, artificial intelligence, digital innovation and creative production, Vaibhav leads Verenic Studio to connect technical research with practical real-world solutions.</p>
+          </div>
+          <div class="leadership-vision">
+            <blockquote>“To develop Verenic Studio into a technology-driven organization that creates meaningful digital experiences and explores the possibilities of future technologies.”</blockquote>
+            <div class="focus-tags">
+              <span>Software Engineering</span>
+              <span>AI &amp; Machine Learning</span>
+              <span>Digital Innovation</span>
+              <span>Creative Production</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="statement-inner reveal">
+        <p class="eyebrow">OUR OBJECTIVE</p>
+        <h2>Engineer ideas. Create experiences.<br><em>Build intelligence for the future.</em></h2>
+        <span class="statement-mark">V.</span>
+      </div>
+    </section>
+
+    <section class="services section-pad" id="services">
+      <div class="section-top">
+        <div><div class="section-kicker reveal">02 / WHAT WE DO</div><h2 class="section-heading reveal">Capabilities with<br><em>purpose.</em></h2></div>
+        <p class="section-aside reveal">Three connected divisions. One integrated vision. From the first idea to a thoughtfully delivered result.</p>
+      </div>
+      <div class="service-list">
+        <article class="service-row reveal">
+          <div class="service-index">01</div>
+          <div class="service-title"><span>DIVISION 01 · TECHNOLOGY &amp; ENGINEERING</span><h3>Build digital foundations.</h3></div>
+          <div class="service-detail">
+            <p>Reliable software, web applications, defensive security assessments, and mentored CSE builds designed around clear requirements.</p>
+            <div class="tags"><span>Web &amp; App Development</span><span>AI &amp; Machine Learning</span><span>Cybersecurity</span><span>CSE Projects</span><span>Digital Products</span></div>
+          </div>
+          <div class="service-arrow">↗</div>
+        </article>
+        <article class="service-row reveal">
+          <div class="service-index">02</div>
+          <div class="service-title"><span>DIVISION 02 · AI RESEARCH &amp; INNOVATION</span><h3>Explore what's next.</h3></div>
+          <div class="service-detail">
+            <p>Project-based AI chatbots, RAG workflows and automation alongside clearly identified exploratory research prototypes.</p>
+            <div class="tags"><span>LLM Applications</span><span>Agentic AI</span><span>RAG</span><span>Intelligent Automation</span><span>Research Prototypes</span></div>
+          </div>
+          <div class="service-arrow">↗</div>
+        </article>
+        <article class="service-row reveal">
+          <div class="service-index">03</div>
+          <div class="service-title"><span>DIVISION 03 · CREATIVE &amp; DIGITAL</span><h3>Make ideas resonate.</h3></div>
+          <div class="service-detail">
+            <p>Visual identity, YouTube thumbnails, video editing and shooting, content writing and consistent social media management.</p>
+            <div class="tags"><span>Brand Identity</span><span>Graphic Design</span><span>Video Production</span><span>Content Creation</span><span>Social Media</span></div>
+          </div>
+          <div class="service-arrow">↗</div>
+        </article>
+      </div>
+      <p class="fine-print">Research and services are kept distinct. Exploratory work is presented as research, not as a finished commercial product. Security assessments are strictly defensive and authorised-only.</p>
+
+      <div class="catalog-wrap reveal">
+        <button type="button" class="button-ghost catalog-toggle" id="catalogToggle" aria-expanded="false" aria-controls="serviceCatalog">
+          Explore all 11 specialized capabilities <span>+</span>
+        </button>
+        <div class="service-catalog" id="serviceCatalog" hidden>
+          <article class="catalog-item"><span>01</span><h4>Web &amp; Application Development</h4><p>Business &amp; corporate websites, e-commerce platforms, custom web &amp; mobile apps, databases, UI/UX and maintenance.</p></article>
+          <article class="catalog-item"><span>02</span><h4>Artificial Intelligence &amp; ML</h4><p>Machine learning models, predictive analytics, recommendation systems, data analysis and AI prototypes.</p></article>
+          <article class="catalog-item"><span>03</span><h4>LLM &amp; Agentic AI Systems</h4><p>AI chatbots, RAG applications, intelligent automation and exploratory agentic workflows.</p></article>
+          <article class="catalog-item"><span>04</span><h4>Cybersecurity &amp; Digital Security</h4><p>Authorised security &amp; vulnerability assessments, secure development practices and security learning resources.</p></article>
+          <article class="catalog-item"><span>05</span><h4>Graphic Design &amp; Brand Identity</h4><p>Logo design, corporate identity, YouTube thumbnails, posters, banners, brand guidelines and presentations.</p></article>
+          <article class="catalog-item"><span>06</span><h4>Professional Video Editing</h4><p>YouTube video editing, Instagram reels, short-form edits, motion graphics, promotional &amp; educational videos.</p></article>
+          <article class="catalog-item"><span>07</span><h4>Video Shooting &amp; Production</h4><p>Corporate video shoots, product photography &amp; videography, event coverage and brand advertisements.</p></article>
+          <article class="catalog-item"><span>08</span><h4>Content Writing &amp; Creation</h4><p>Website copy, SEO-friendly articles, blog writing, social media captions, brand storytelling and educational content.</p></article>
+          <article class="catalog-item"><span>09</span><h4>Social Media Management</h4><p>Instagram, YouTube and Facebook management, content scheduling, positioning, strategy and analytics reporting.</p></article>
+          <article class="catalog-item"><span>10</span><h4>CSE Academic Projects</h4><p>Mentoring, technical guidance, Python/ML/Web/IoT prototypes, documentation and demonstrations for students.</p></article>
+          <article class="catalog-item"><span>11</span><h4>Digital Product Development</h4><p>Custom software products, digital tools, reusable solutions and original technology builds.</p></article>
+        </div>
+      </div>
+
+      <div class="ecosystem-block">
+        <div class="sub-header reveal">
+          <span class="eyebrow">TECHNOLOGY ECOSYSTEM</span>
+          <h3>Languages, frameworks and creative tools behind our work.</h3>
+        </div>
+        <div class="ecosystem-grid">
+          <article class="eco-card reveal">
+            <h4>Programming Languages</h4>
+            <div class="tags"><span>Python</span><span>C</span><span>C++</span><span>JavaScript</span></div>
+          </article>
+          <article class="eco-card reveal">
+            <h4>Web Technologies</h4>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>React</span></div>
+          </article>
+          <article class="eco-card reveal">
+            <h4>AI &amp; Machine Learning</h4>
+            <div class="tags"><span>NumPy</span><span>Pandas</span><span>Scikit-learn</span><span>XGBoost</span></div>
+          </article>
+          <article class="eco-card reveal">
+            <h4>Development &amp; Deployment</h4>
+            <div class="tags"><span>Git</span><span>GitHub</span><span>Streamlit</span></div>
+          </article>
+          <article class="eco-card reveal">
+            <h4>Creative Technologies</h4>
+            <div class="tags"><span>Adobe Photoshop</span><span>Adobe Illustrator</span><span>Premiere Pro</span><span>After Effects</span></div>
+          </article>
+          <article class="eco-card eco-highlight reveal">
+            <h4>Emerging Technologies</h4>
+            <div class="tags"><span>Large Language Models</span><span>Generative AI</span><span>Agentic AI</span><span>RAG</span><span>Intelligent Automation</span><span>IoT &amp; Embedded</span></div>
+          </article>
+        </div>
+        <p class="fine-print reveal">Technologies listed reflect tools relevant to our work and roadmap. We recommend the right stack per engagement based on goals, budget and maintainability.</p>
+      </div>
+    </section>
+
+    <section class="innovation section-pad" id="innovation">
+      <canvas class="fx" aria-hidden="true"></canvas>
+      <div class="innovation-orb"></div>
+      <div class="section-kicker reveal">03 / VERENIC INNOVATION LAB</div>
+      <div class="innovation-layout">
+        <div class="innovation-copy reveal">
+          <p class="eyebrow gold-text">RESEARCHING TODAY. BUILDING TOMORROW.</p>
+          <h2 class="section-heading light">Curiosity is our<br><em>starting point.</em></h2>
+          <p>The Innovation Lab reflects our long-term interest in independent research and experimental development: exploring emerging technologies, testing practical applications and turning promising ideas into useful solutions.</p>
+        </div>
+        <div class="research-grid reveal">
+          <div><b>01</b><span>Large Language Model development and experimentation</span></div>
+          <div><b>02</b><span>Agentic AI systems</span></div>
+          <div><b>03</b><span>Intelligent workflow automation</span></div>
+          <div><b>04</b><span>AI-powered business solutions</span></div>
+          <div><b>05</b><span>Machine learning applications</span></div>
+          <div><b>06</b><span>Cybersecurity research</span></div>
+          <div><b>07</b><span>Experimental software development</span></div>
+          <div><b>08</b><span>Intelligent digital systems</span></div>
+        </div>
+      </div>
+      <div class="research-note reveal"><span>RESEARCH PHILOSOPHY</span><p>Explore emerging technologies, experiment with practical applications and turn promising ideas into useful solutions.</p></div>
+      <p class="fine-print dark-fine">The Innovation Lab is an area of independent, early-stage exploration. It does not refer to published papers, proprietary models, patents or completed products.</p>
+    </section>
+
+    <section class="portfolio section-pad" id="portfolio">
+      <div class="section-kicker reveal">04 / PORTFOLIO</div>
+      <div class="section-top portfolio-top">
+        <h2 class="section-heading reveal">Our <em>portfolio.</em></h2>
+        <p class="section-aside reveal">Visual design, motion reels, web builds and AI prototypes — organized by discipline.</p>
+      </div>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Portfolio categories"></div>
+      <div class="gallery" id="gallery"></div>
+      <dialog class="viewer" id="viewer" aria-label="Image preview">
+        <button type="button" class="viewer-close" aria-label="Close image preview">✕</button>
+        <img alt="">
+        <p class="viewer-caption"></p>
+      </dialog>
+    </section>
+
+    <section class="work section-pad" id="work">
+      <div class="section-top">
+        <div><div class="section-kicker reveal">05 / SELECTED WORK</div><h2 class="section-heading reveal">Ideas in<br><em>development.</em></h2></div>
+        <p class="section-aside reveal">A growing portfolio of personal projects, independent research and concepts. Each item is labelled by its current stage.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-feature reveal">
+          <div class="project-visual visual-one"><span class="visual-orbit"></span><span class="visual-symbol">↗</span><small>ML / PREDICTION</small></div>
+          <div class="project-meta"><span>01 · PERSONAL PROJECT</span><span class="stage">PROTOTYPE</span></div>
+          <h3>Smart Vehicle Price Prediction &amp; Recommendation System</h3>
+          <p>A machine learning system that estimates vehicle prices and recommends suitable options.</p>
+          <div class="project-info"><span>APPROACH</span><p>Brand, model, year, fuel type, transmission and kilometres driven.</p></div>
+          <div class="project-info"><span>TECHNOLOGIES</span><p>Python · Pandas · NumPy · Scikit-learn · Streamlit</p></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-two"><span class="wave-lines">〰</span><small>ACOUSTIC / SENSING</small></div>
+          <div class="project-meta"><span>02 · INDEPENDENT RESEARCH</span><span class="stage">CONCEPT</span></div>
+          <h3>Acoustic Sensing for Warehouse Grain-Loss Monitoring</h3>
+          <p>A proposal to use acoustic sensing to monitor possible grain loss in storage.</p>
+          <div class="project-info"><span>APPROACH</span><p>Piezoelectric sensing nodes with analysis to flag anomalies. Field testing is still required.</p></div>
+          <div class="project-info"><span>TECHNOLOGIES</span><p>Piezoelectric sensors · Python (proposed)</p></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-three"><span class="village-symbol">⌂</span><small>IOT / SMART SYSTEMS</small></div>
+          <div class="project-meta"><span>03 · DIGITAL CONCEPT</span><span class="stage">CONCEPT</span></div>
+          <h3>Smart Village 2.0</h3>
+          <p>A technology-enabled concept for improving services and resource management in villages.</p>
+          <div class="project-info"><span>APPROACH</span><p>Connected sensing, data and digital tools working together.</p></div>
+          <div class="project-info"><span>TECHNOLOGIES</span><p>IoT (proposed)</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="audience section-pad" id="audience">
+      <div class="section-kicker reveal">06 / WHO WE SERVE</div>
+      <div class="section-top">
+        <h2 class="section-heading reveal">Different needs.<br><em>One thoughtful approach.</em></h2>
+        <p class="section-aside reveal">We support people and organisations at different stages of their digital journey.</p>
+      </div>
+      <div class="audience-grid">
+        <div class="audience-item reveal"><span>01</span><h3>Startups &amp; Entrepreneurs</h3><p>MVP and prototype development, brand identity and launch content.</p></div>
+        <div class="audience-item reveal"><span>02</span><h3>Small &amp; Medium Businesses</h3><p>Websites, custom tools, automation and ongoing creative support.</p></div>
+        <div class="audience-item reveal"><span>03</span><h3>Educational Institutions</h3><p>Project guidance, educational content and video production.</p></div>
+        <div class="audience-item reveal"><span>04</span><h3>Individual Clients</h3><p>Personal websites, portfolios and focused design, development and editing.</p></div>
+        <div class="audience-item reveal"><span>05</span><h3>Creators &amp; YouTubers</h3><p>Video editing, thumbnails, content planning and channel management.</p></div>
+        <div class="audience-item reveal"><span>06</span><h3>Digital &amp; E-commerce</h3><p>E-commerce builds, product visuals, digital tools and marketing creatives.</p></div>
+        <div class="audience-item reveal"><span>07</span><h3>Digital Businesses</h3><p>Scalable web apps, data-driven features, social strategy and analytics.</p></div>
+        <div class="audience-item reveal"><span>08</span><h3>Corporate Organizations</h3><p>Custom software, AI exploration, corporate video and brand materials.</p></div>
+      </div>
+    </section>
+
+    <section class="process section-pad" id="process">
+      <div class="section-kicker reveal">07 / HOW WE WORK</div>
+      <h2 class="section-heading reveal">A clear path from<br><em>brief to build.</em></h2>
+      <div class="process-layout">
+        <div class="process-steps">
+          <div class="process-step reveal"><b>01</b><div><h3>Discover</h3><p>Understand client requirements, challenges and objectives.</p></div></div>
+          <div class="process-step reveal"><b>02</b><div><h3>Strategize</h3><p>Define the scope, solution, budget and timeline.</p></div></div>
+          <div class="process-step reveal"><b>03</b><div><h3>Design</h3><p>Create the technical architecture or creative direction.</p></div></div>
+          <div class="process-step reveal"><b>04</b><div><h3>Develop</h3><p>Build and implement the proposed solution.</p></div></div>
+          <div class="process-step reveal"><b>05</b><div><h3>Test &amp; Review</h3><p>Evaluate functionality, quality and requirements.</p></div></div>
+          <div class="process-step reveal"><b>06</b><div><h3>Deliver</h3><p>Provide the agreed final deliverables.</p></div></div>
+          <div class="process-step reveal"><b>07</b><div><h3>Support</h3><p>Offer maintenance and post-delivery assistance according to agreed terms.</p></div></div>
+        </div>
+        <aside class="engagement-card reveal">
+          <span class="eyebrow">WAYS TO COLLABORATE</span>
+          <div><b>01</b><h3>Project-based</h3><p>Specific requirements, defined deliverables and agreed timelines.</p></div>
+          <div><b>02</b><h3>Monthly partnership</h3><p>Ongoing video editing, graphic design, social media management and technical services.</p></div>
+          <div><b>03</b><h3>Custom development</h3><p>Software applications, AI solutions, research prototypes and specialised technology development.</p></div>
+          <p class="engagement-note">Pricing and timelines depend on project scope and requirements, and are agreed with the client before work begins.</p>
+        </aside>
+      </div>
+
+      <div class="why-roadmap">
+        <div class="why-block">
+          <div class="sub-header reveal">
+            <span class="eyebrow">WHY VERENIC STUDIO</span>
+            <h3>Built for clarity, craft and reliability.</h3>
+          </div>
+          <div class="why-grid">
+            <div class="why-item reveal"><b>01</b><span>Multiple complementary capabilities under one brand</span></div>
+            <div class="why-item reveal"><b>02</b><span>Technology combined with creative execution</span></div>
+            <div class="why-item reveal"><b>03</b><span>Practical problem-solving</span></div>
+            <div class="why-item reveal"><b>04</b><span>Flexible engagement models</span></div>
+            <div class="why-item reveal"><b>05</b><span>Continuous research and learning</span></div>
+            <div class="why-item reveal"><b>06</b><span>Transparent communication</span></div>
+            <div class="why-item reveal"><b>07</b><span>Client-focused development</span></div>
+            <div class="why-item reveal"><b>08</b><span>Commitment to quality</span></div>
+            <div class="why-item reveal"><b>09</b><span>Future-oriented thinking</span></div>
+          </div>
+        </div>
+
+        <div class="roadmap-block">
+          <div class="sub-header reveal">
+            <span class="eyebrow">STRATEGIC ROADMAP</span>
+            <h3>Where we are heading next.</h3>
+          </div>
+          <div class="roadmap-list">
+            <div class="roadmap-item reveal"><span>PHASE 01 · FOUNDATION</span><p>Establish brand identity, develop the portfolio and strengthen service delivery.</p></div>
+            <div class="roadmap-item reveal"><span>PHASE 02 · GROWTH</span><p>Acquire clients, expand collaborations and improve operational capabilities.</p></div>
+            <div class="roadmap-item reveal"><span>PHASE 03 · PRODUCT DEVELOPMENT</span><p>Develop proprietary software, AI applications and reusable digital products.</p></div>
+            <div class="roadmap-item reveal"><span>PHASE 04 · RESEARCH &amp; INNOVATION</span><p>Expand LLM research, Agentic AI and experimental technology development.</p></div>
+            <div class="roadmap-item reveal"><span>PHASE 05 · EXPANSION</span><p>Build specialised teams, strengthen partnerships and explore international markets.</p></div>
+          </div>
+          <p class="fine-print reveal">Future objectives: the roadmap describes where Verenic Studio intends to go. These are goals, not completed achievements.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="closing-inner reveal">
+        <p class="eyebrow">HAVE AN IDEA IN MIND?</p>
+        <h2>Let's build<br><em>something meaningful.</em></h2>
+        <a class="button button-gold" href="#contact">Start a project <span>↗</span></a>
+      </div>
+      <div class="closing-decoration">V.</div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="section-kicker reveal">08 / CONTACT &amp; BUSINESS ENQUIRIES</div>
+      <div class="contact-layout">
+        <div class="reveal">
+          <h2 class="section-heading">The next step<br>starts with <em>a conversation.</em></h2>
+          <p class="contact-intro">For project enquiries, partnerships or collaboration, prepare a quick project brief or connect directly with our founder.</p>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/vaibhav-verma-953044344/" target="_blank" rel="noreferrer"><span>LINKEDIN</span><strong>Vaibhav Verma</strong><b>↗</b></a>
+            <a href="https://www.youtube.com/@im_Vaibhav_Verma" target="_blank" rel="noreferrer"><span>YOUTUBE</span><strong>@im_Vaibhav_Verma</strong><b>↗</b></a>
+            <a href="https://github.com/thesecretone09" target="_blank" rel="noreferrer"><span>GITHUB</span><strong>thesecretone09</strong><b>↗</b></a>
+            <a href="assets/documents/verenic-company-profile.pdf" target="_blank" rel="noreferrer"><span>COMPANY PROFILE</span><strong>View the PDF (20 pages)</strong><b>↗</b></a>
+          </div>
+        </div>
+
+        <form class="enquiry-form reveal" id="enquiryForm" novalidate>
+          <span class="eyebrow">PROJECT BRIEF BUILDER</span>
+          <h3>Tell us what you are building.</h3>
+          <div class="form-row">
+            <label>
+              <span>Your name</span>
+              <input type="text" name="name" required placeholder="e.g. Aarav Mehta">
+            </label>
+            <label>
+              <span>Organization / Role</span>
+              <input type="text" name="org" placeholder="Optional">
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span>Division / Focus</span>
+              <select name="division">
+                <option value="Technology &amp; Engineering">Technology &amp; Engineering</option>
+                <option value="AI Research &amp; Automation">AI Research &amp; Automation</option>
+                <option value="Creative &amp; Digital Solutions">Creative &amp; Digital Solutions</option>
+                <option value="CSE / Academic Mentorship">CSE / Academic Mentorship</option>
+              </select>
+            </label>
+            <label>
+              <span>Engagement Model</span>
+              <select name="model">
+                <option value="Project-based">Project-based</option>
+                <option value="Monthly partnership">Monthly partnership</option>
+                <option value="Custom development">Custom development</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            <span>Project goals &amp; timeline</span>
+            <textarea name="brief" rows="4" required placeholder="Briefly share your goals, scope, or timeline..."></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="button button-gold">Copy brief &amp; open LinkedIn <span>↗</span></button>
+            <button type="button" class="button-ghost" id="copyBriefBtn">Copy brief only</button>
+          </div>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#top"><img class="brand-mark" src="assets/logo/logo.png" alt="Verenic Studio logo"><span class="brand-name">VERENIC<span>STUDIO</span></span></a>
+    <p>Engineering Ideas. Creating Experiences. Building Intelligence.</p>
+    <div class="footer-motto">Technology with Purpose · Creativity without Limits · Innovation for Tomorrow</div>
+    <div class="footer-bottom"><span>© <span id="year"></span> VERENIC STUDIO</span><span>ALL RIGHTS RESERVED</span><a href="#top">BACK TO TOP ↑</a></div>
+  </footer>
+  <script src="js/projects.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
